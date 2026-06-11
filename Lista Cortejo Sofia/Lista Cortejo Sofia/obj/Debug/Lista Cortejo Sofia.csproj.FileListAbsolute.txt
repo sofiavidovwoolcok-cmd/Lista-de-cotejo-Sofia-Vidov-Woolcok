@@ -1,0 +1,5 @@
+C:\Users\alumno\Documents\Sofia V Std tareas\Lista Cortejo Sofia\Lista Cortejo Sofia\obj\Debug\Lista Cortejo Sofia.csproj.AssemblyReference.cache
+C:\Users\alumno\Documents\Sofia V Std tareas\Lista Cortejo Sofia\Lista Cortejo Sofia\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\alumno\Documents\Sofia V Std tareas\Lista Cortejo Sofia\Lista Cortejo Sofia\obj\Debug\Lista_Cortejo_Sofia.Properties.Resources.resources
+C:\Users\alumno\Documents\Sofia V Std tareas\Lista Cortejo Sofia\Lista Cortejo Sofia\obj\Debug\Lista Cortejo Sofia.csproj.GenerateResource.cache
+C:\Users\alumno\Documents\Sofia V Std tareas\Lista Cortejo Sofia\Lista Cortejo Sofia\obj\Debug\Lista Cortejo Sofia.csproj.CoreCompileInputs.cache
